@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MUSLIM ESSENTIAL HUB - Services</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* BACKGROUND */
+body{
+  background: linear-gradient(135deg, #f4f7ff, #e9f0ff);
+}
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background: linear-gradient(90deg, #0b3d91, #1e5edb);
+  padding:12px 30px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.logo img{
+  width:80px;
+  border-radius:50%;
+  animation: logoAnim 6s infinite alternate ease-in-out;
+}
+
+@keyframes logoAnim{
+  from{transform:rotate(0deg) scale(1);}
+  to{transform:rotate(360deg) scale(1.1);}
+}
+
+.nav-links{
+  display:flex;
+  gap:25px;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  font-size:18px;
+  padding:6px 10px;
+  border-radius:6px;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  background:white;
+  color:#0b3d91;
+}
+
+/* TITLE */
+.title{
+  text-align:center;
+  padding:60px 20px 30px;
+}
+
+.title h1{
+  color:#0b3d91;
+  font-size:42px;
+  margin-bottom:10px;
+}
+
+.title p{
+  color:#444;
+  font-size:18px;
+  max-width:650px;
+  margin:auto;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+  max-width:1100px;
+  margin:auto;
+  padding:30px;
+}
+
+/* CARD */
+.card{
+  background:white;
+  border-radius:18px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.12);
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-12px);
+  box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+.img{
+  height:180px;
+  overflow:hidden;
+}
+
+.img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:0.5s;
+}
+
+.card:hover img{
+  transform:scale(1.1);
+}
+
+.card h3{
+  padding:12px 15px 5px;
+  color:#0b3d91;
+  font-size:20px;
+}
+
+.card p{
+  padding:0 15px 15px;
+  color:#555;
+  font-size:15px;
+}
+/* FOOTER */
+.footer{
+  text-align:center;
+  background:#111;
+  color:white;
+  padding:20px;
+  margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="muslim.png" alt="Muslim Essential Hub Logo">
+  </div>
+
+  <div class="nav-links">
+    <a href="intro.html">Intro</a>
+    <a href="ABOUT.HTML">About</a>
+    <a href="SHOP.html">Shop</a>
+    <a href="SERVICE.HTML">Services</a>
+    <a href="CONTACT.html">Contact</a>
+  </div>
+</nav>
+
+<!-- TITLE -->
+<div class="title">
+  <h1>Muslim Essential Hub</h1>
+  <p>
+    A trusted Islamic platform providing essential services, community support, halal lifestyle solutions and educational guidance.
+  </p>
+</div>
+
+<!-- GRID -->
+<div class="grid">
+
+  <!-- 1 -->
+  <div class="card">
+    <div class="img">
+      <img src="https://images.unsplash.com/photo-1520975958225-5a1b6c3c6f6c?auto=format&fit=crop&w=1200&q=80">
+    </div>
+    <h3>Community Support</h3>
+    <p>Helping families and individuals with essential community services.</p>
+  </div>
+
+  <!-- 2 -->
+  <div class="card">
+    <div class="img">
+      <img src="https://images.unsplash.com/photo-1609599006353-e629aaab2e1a?auto=format&fit=crop&w=1200&q=80">
+    </div>
+    <h3>Islamic Guidance</h3>
+    <p>Providing authentic Islamic knowledge and daily life guidance.</p>
+  </div>
+
+  <!-- 3 -->
+  <div class="card">
+    <div class="img">
+      <img src="https://images.unsplash.com/photo-1604908176997-125f25cc500f?auto=format&fit=crop&w=1200&q=80">
+    </div>
+    <h3>Halal Services</h3>
+    <p>Ensuring halal verified services for food and lifestyle needs.</p>
+  </div>
+
+  <!-- 4 -->
+  <div class="card">
+    <div class="img">
+      <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80">
+    </div>
+    <h3>Educational Help</h3>
+    <p>Supporting Islamic and modern education for everyone.</p>
+  </div>
+
+</div>
+<!-- FOOTER -->
+<div class="footer">
+  <p>© 2026 Muslim Essential Hub | All Rights Reserved</p>
+</div>
+
+
+</body>
+</html>

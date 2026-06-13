@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muslim Essential Hub - Shop</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background: linear-gradient(90deg, #0b3d91, #1e5edb);
+  padding:12px 30px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.logo img{
+  width:80px;
+  border-radius:50%;
+  transition:0.3s;
+}
+
+.logo img:hover{
+  transform:scale(1.1);
+}
+
+.nav-links{
+  display:flex;
+  gap:25px;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  font-size:18px;
+  padding:6px 10px;
+  border-radius:6px;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  background:white;
+  color:#0b3d91;
+}
+
+/* TITLE */
+.title{
+  text-align:center;
+  padding:50px 20px 20px;
+}
+
+.title h1{
+  color:#0b3d91;
+  font-size:40px;
+}
+
+.title p{
+  color:#555;
+  margin-top:10px;
+  font-size:16px;
+}
+
+/* SHOP GRID */
+.shop-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+  padding:40px;
+  max-width:1200px;
+  margin:auto;
+}
+
+/* PRODUCT CARD */
+.product-card{
+  background:white;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.12);
+  transition:0.4s;
+}
+
+.product-card:hover{
+  transform:translateY(-10px);
+}
+
+.product-img{
+  height:200px;
+  overflow:hidden;
+}
+
+.product-img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:0.5s;
+}
+
+.product-card:hover img{
+  transform:scale(1.1);
+}
+
+.product-info{
+  padding:15px;
+}
+
+.product-info h3{
+  color:#0b3d91;
+  margin-bottom:8px;
+}
+
+.product-info p{
+  color:#555;
+  font-size:14px;
+  margin-bottom:10px;
+}
+
+.price{
+  font-weight:bold;
+  color:green;
+  margin-bottom:10px;
+}
+
+.btn{
+  display:inline-block;
+  padding:8px 12px;
+  background:#0b3d91;
+  color:white;
+  text-decoration:none;
+  border-radius:6px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#1e5edb;
+}
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  background:#111;
+  color:white;
+  padding:20px;
+  margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="logo">
+    <img src="muslim.png" alt="Muslim Essential Hub Logo">
+  </div>
+
+  <div class="nav-links">
+    <a href="intro.html">Intro</a>
+    <a href="about.html">About</a>
+    <a href="shop.html">Shop</a>
+    <a href="service.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</div>
+
+<!-- TITLE -->
+<div class="title">
+  <h1>Muslim Essential Hub Shop</h1>
+  <p>Quality Islamic lifestyle products & essentials for everyday needs</p>
+</div>
+
+<!-- SHOP ITEMS -->
+<div class="shop-container">
+
+  <!-- PRODUCT 1 -->
+  <div class="product-card">
+    <div class="product-img">
+      <img src="https://plus.unsplash.com/premium_photo-1677231559663-b9f6a7c33c77?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fGlzbGFtaWMlMjBib29rJTIwc2V0fGVufDB8fDB8fHww" alt="book set">
+    </div>
+    <div class="product-info">
+      <h3>Islamic Books Set</h3>
+      <p>Best books for Islamic learning and guidance.</p>
+      <div class="price">Rs. 1,500</div>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+
+  <!-- PRODUCT 2 -->
+  <div class="product-card">
+    <div class="product-img">
+      <img src="https://media.istockphoto.com/id/2157217036/photo/tally-digital-counter-in-the-finger-white-background.webp?a=1&b=1&s=612x612&w=0&k=20&c=xSJtnG0yimjUsezVUWqBg45srKtTCPX8mCzL1HJZys8=" alt="tasbeeh counter">
+    </div>
+    <div class="product-info">
+      <h3>Tasbeeh Digital Counter</h3>
+      <p>Smart digital tasbeeh for daily zikr.</p>
+      <div class="price">Rs. 800</div>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+
+  <!-- PRODUCT 3 -->
+  <div class="product-card">
+    <div class="product-img">
+  <img src="https://images.unsplash.com/photo-1589725617374-6d1cd65c8014?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHByYXllciUyMG1hdHxlbnwwfHwwfHx8MA%3D%3D" alt="prayer musla">
+    </div>
+    <div class="product-info">
+      <h3>Prayer Mat Premium</h3>
+      <p>Soft and comfortable prayer mat for daily use.</p>
+      <div class="price">Rs. 1,200</div>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+
+  <!-- PRODUCT 4 -->
+  <div class="product-card">
+    <div class="product-img">
+<img src="https://images.unsplash.com/photo-1662202999685-1a6ca73ef526?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aXNsYW1pYyUyMHdhbGxhcnR8ZW58MHx8MHx8fDA%3D" alt="wallart">
+    </div>
+    <div class="product-info">
+      <h3>Islamic Wall Art</h3>
+      <p>Beautiful decor for home with Islamic design.</p>
+      <div class="price">Rs. 2,000</div>
+      <a href="#" class="btn">Buy Now</a>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <p>© 2026 Muslim Essential Hub | All Rights Reserved</p>
+</div>
+
+</body>
+</html>

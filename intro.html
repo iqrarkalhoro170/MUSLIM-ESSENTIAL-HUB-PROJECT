@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUSLIM ESSENTIONAL HUB</title>
+  
+  <style>
+    /* ==========================================
+       1. VARIABLES & RESET
+       ========================================== */
+    :root {
+        --primary-color: #0c392b;     /* Deep Islamic Green */
+        --accent-color: #cda45e;      /* Elegant Gold */
+        --text-dark: #222222;
+        --text-light: #ffffff;
+        --bg-light: #f4f7f5;
+        --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        --transition: all 0.3s ease;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: var(--font-main);
+        line-height: 1.6;
+        background-color: var(--bg-light);
+        color: var(--text-dark);
+    }
+
+    /* ==========================================
+       2. NAVBAR SECTION
+       ========================================== */
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 8%;
+        background-color: var(--primary-color);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .logo img {
+        height: 50px;
+        object-fit: contain;
+        transition: var(--transition);
+    }
+
+    .logo img:hover {
+        transform: scale(1.05);
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 25px;
+    }
+
+    .nav-links a {
+        color: var(--text-light);
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 1rem;
+        position: relative;
+        padding: 5px 0;
+        transition: var(--transition);
+    }
+
+    /* Hover underline effect */
+    .nav-links a::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background-color: var(--accent-color);
+        transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+        color: var(--accent-color);
+    }
+
+    .nav-links a:hover::after {
+        width: 100%;
+    }
+
+    /* ==========================================
+       3. ANIMATION SECTION (HERO BANNER)
+       ========================================== */
+    .muslim {
+        width: 100%;
+        height: 50vh;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .muslim img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        filter: brightness(75%); /* Image ko thoda dark kiya taake premium look aaye */
+        animation: zoomEffect 15s infinite alternate ease-in-out;
+    }
+
+    @keyframes zoomEffect {
+        0% { transform: scale(1); }
+        100% { transform: scale(1.1); }
+    }
+
+    /* ==========================================
+       4. ABOUT SECTION
+       ========================================== */
+    .about {
+        max-width: 1200px;
+        margin: 60px auto;
+        padding: 0 20px;
+        display: flex;
+        align-items: center;
+        gap: 50px;
+    }
+
+    /* Image container */
+    .about > div:first-child {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+    }
+
+    .about img {
+        width: 100%;
+        max-width: 450px;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        transition: var(--transition);
+    }
+
+    .about img:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(12, 57, 43, 0.2);
+    }
+
+    .about-text {
+        flex: 1.2;
+    }
+
+    .about-text h2 {
+        font-size: 2rem;
+        color: var(--primary-color);
+        margin-bottom: 20px;
+        position: relative;
+        padding-bottom: 10px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .about-text h2::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 60px;
+        height: 3px;
+        background-color: var(--accent-color);
+    }
+
+    .about-text p {
+        font-size: 1.05rem;
+        color: #555;
+        margin-bottom: 18px;
+        text-align: justify;
+    }
+
+    /* ==========================================
+       5. FOOTER SECTION
+       ========================================== */
+    .footer {
+        background-color: var(--primary-color);
+        color: var(--text-light);
+        text-align: center;
+        padding: 40px 20px;
+        margin-top: 60px;
+        border-top: 4px solid var(--accent-color);
+    }
+
+    .footer h2 {
+        font-size: 1.5rem;
+        color: var(--accent-color);
+        margin-bottom: 10px;
+        font-weight: 600;
+    }
+
+    .footer p {
+        font-size: 0.95rem;
+        opacity: 0.8;
+        letter-spacing: 1px;
+    }
+
+    /* ==========================================
+       6. MEDIA QUERIES (RESPONSIVE DESIGN)
+       ========================================== */
+
+    /* Tablets and Smaller Desktops */
+    @media (max-width: 992px) {
+        .navbar {
+            padding: 15px 5%;
+        }
+        
+        .about {
+            gap: 30px;
+            margin: 40px auto;
+        }
+        
+        .about-text h2 {
+            font-size: 1.75rem;
+        }
+    }
+
+    /* Mobile Devices */
+    @media (max-width: 768px) {
+        .navbar {
+            flex-direction: column;
+            gap: 15px;
+            padding: 15px;
+        }
+
+        .nav-links {
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .nav-links a {
+            font-size: 0.95rem;
+        }
+
+        .muslim {
+            height: 35vh; 
+        }
+
+        .about {
+            flex-direction: column; /* Stacks image on top of text */
+            text-align: center;
+            gap: 40px;
+        }
+
+        .about-text h2::after {
+            left: 50%;
+            transform: translateX(-50%); 
+        }
+
+        .about-text p {
+            text-align: center; 
+            font-size: 1rem;
+        }
+        
+        .footer {
+            padding: 30px 15px;
+        }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">
+      <img src="muslim.png" alt="Logo">
+    </div>
+
+    <div class="nav-links">
+      <a href="intro.html">Intro</a>
+      <a href="About.html">About</a>
+      <a href="SHOP.html">SHOP</a>
+      <a href="Services.html">Services</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <div class="muslim">
+    <img src="https://media.istockphoto.com/id/1301860553/photo/mosque-in-a-small-town.webp?a=1&b=1&s=612x612&w=0&k=20&c=TNdeBAlNs-y5hg5vQ3o7PoWg0jyS7zDSy2-UP8jVGMA=" alt="mosque-in-a-small-town">
+  </div>
+
+  <section class="about">
+    <div>
+      <img src="https://media.istockphoto.com/id/2272256890/photo/men-traditional-cap-isolated-on-white-background.webp?a=1&b=1&s=612x612&w=0&k=20&c=LnNevACiKB6Xu4bH6eaoShxWn9bbdIDKxf0wS7RB390=" alt="islamic cap">
+    </div>
+
+    <div class="about-text">
+      <h2>INTRODUCTION TO Muslim Essential hub</h2>
+
+      <p>
+        Muslim Essential Hub mein khush aamdeed! Yeh platform aapki rozmarra ki Islami zarooriyat ko poora karne ke liye banaya gaya hai.
+        Hamara maqsad aap tak authentic Islamic products, sahi ilm, aur rohani sukoon pohnchana hai. Chahay aapko Deeni kitabein chahiye hon, rozmarra ki ibadat ka saman, 
+        ya phir sahi guidance—hum ne har cheez ko ek hi jagah jama kar diya hai taake aapka Deeni safar aasan aur behtar ho sakay.
+      </p>
+
+      <p>
+        Aj ki masroof zindagi mein Deen aur Duniya ko sath lekar chalna aik chalan (challenge) hai. 
+        Isi liye Muslim Essential Hub aapka digital sathi hai, jo aapko aapki deeni pehchan aur values ke qareeb rakhta hai.
+        Hum sirf aik brand nahi, balkeh aik aisi community hain jo har Muslim ke lifestyle ko behtar aur ba-maqsad banana chahti hai. 
+        Yahan aapko milega har wo essential item aur content jo aapki rohaniyat ko taaza rakhay.
+      </p>
+
+      <p>
+        Muslim Essential Hub—Aapki rohani aur Islami zarooriyat ka wahed markaz.
+        Hum aapki zindagi mein Deen ke rang ko mazeed gehra karne ke liye behtareen aur authentic Islami essentials pesh karte hain. 
+        Hamari koshish hai ke har Muslim tak aisi cheezein aur maloomat pohnchein jo unki ibadat mein khushu aur khuzu paida karein. Aaiye,
+        hamare sath judiye aur apne Deeni safar ko aur bhi khubsoorat banaiye.
+      </p>
+    </div>
+  </section>
+<!-- FOOTER -->
+<div class="footer">
+  <p>© 2026 Muslim Essential Hub | All Rights Reserved</p>
+</div>
+
+</body>
+</html>
